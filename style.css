@@ -36,7 +36,7 @@ font-family: "Roboto", sans-serif;
   margin:25px 0 10px;
   position: relative;
   right: 45%;
-  bottom: 30%;
+ 
 }
 
 h1{
@@ -53,7 +53,7 @@ p{
   opacity:.85;
   color: #cb7410;
   position: relative;
-  bottom: 60%;
+  bottom: 0;
   
 }
 
@@ -176,4 +176,114 @@ p{
     margin-top:12px;
   }
 
+}
+/* ===== GLOBAL LAYOUT FIX ===== */
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.main-wrapper,
+.container,
+.hero-section {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* ===== LOGO POSITION ===== */
+.logo {
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  width: 90px;
+  z-index: 10;
+}
+
+.logo img {
+  width: 100%;
+  height: auto;
+}
+
+/* ===== HERO CONTENT ===== */
+.hero-content {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  padding: 120px 20px 40px;
+}
+
+.hero-title {
+  font-size: clamp(28px, 5vw, 54px);
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  max-width: 680px;
+  margin: 0 auto 30px;
+  font-size: clamp(14px, 2.5vw, 18px);
+}
+
+/* ===== COUNTDOWN ===== */
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.count-box {
+  min-width: 70px;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+/* ===== GLOBE / CANVAS SAFETY ===== */
+canvas,
+.globe,
+#globe,
+.scene-container {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: auto;
+}
+
+/* ===== BUTTON ===== */
+.hero-btn {
+  margin-top: 25px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .logo {
+    width: 75px;
+  }
+
+  .hero-content {
+    padding-top: 100px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .logo {
+    width: 60px;
+    top: -15px;
+    left: 5px;
+  }
+
+  .hero-content {
+    padding-top: 90px;
+  }
+
+  .countdown {
+    gap: 8px;
+  }
+
+  .count-box {
+    min-width: 60px;
+    padding: 8px 10px;
+  }
 }
